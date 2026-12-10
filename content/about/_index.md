@@ -11,7 +11,7 @@ title = "About"
 
 math = true
 mermaid = false
-copy = false
+code_copy = false
 comment = false
 reaction = false
 +++

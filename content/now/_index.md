@@ -11,12 +11,12 @@ title = "Now"
 
 math = false
 mermaid = false
-copy = false
+code_copy = false
 comment = false
 reaction = false
 +++
 
-This is a [now page](https://nownownow.com/about), inspired by Derek Sivers. Last updated: January 2026.
+This is a [now page](https://nownownow.com/about), inspired by Derek Sivers. Last updated: December 2026.
 
 ## Work
 
@@ -30,15 +30,15 @@ Currently working at [GetReal Security](https://www.getrealsecurity.com/) as an 
 
 Right now I'm diving deep into:
 
-- DuckDB's novel datalake format [Ducklake](ducklake.select)
-- Vector encryption and security patterns.
-- Automating more of my personal fincancial workflows.
+- Reducing cross-AZ data transfer costs
+- Multi-modal model training
+- Building verification systems for AI to improve code quality and time-to-merge.
 
 ## Projects
 
 Active side projects:
 
-- N/A: Startups are all-consuming.
+- P2P, E2EE Video Conferencing App (Stealth)
 
 ## Reading
 

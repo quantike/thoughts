@@ -7,17 +7,6 @@ lang = 'en'
 # Show footer in home page
 footer = true
 
-# If you don't want to display id/bio/avatar, simply comment out that line
-name = "Ike"
-id = "quantike"
-bio = "Thoughts on systems and software"
-# avatar = "/img/Crying_Cat.jpg"
-links = [
-    { name = "GitHub", icon = "github", url = "https://github.com/quantike" },
-    { name = "Twitter", icon = "twitter", url = "https://x.com/ieszczyk" },
-    { name = "Email", icon = "email", url = "mailto:howdy@quantike.xyz" },
-]
-
 # Show a few recent posts in home page
 recent = true
 recent_max = 3

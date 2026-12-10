@@ -185,6 +185,18 @@
       }
     },
     {
+      "scope": ["markup.inserted", "punctuation.definition.inserted"],
+      "settings": {
+        "foreground": "#b8bb26"
+      }
+    },
+    {
+      "scope": ["markup.deleted", "punctuation.definition.deleted"],
+      "settings": {
+        "foreground": "#fb4934"
+      }
+    },
+    {
       "scope": ["markup.quote"],
       "settings": {
         "foreground": "#928374",

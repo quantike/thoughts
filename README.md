@@ -8,7 +8,7 @@ This site is built with [Zola](https://www.getzola.org/), a fast static site gen
 
 ### Prerequisites
 
-Install Zola:
+Install Zola 0.23.4 or later:
 ```bash
 # macOS
 brew install zola
@@ -58,13 +58,13 @@ This site uses the [Serene](https://github.com/isunjn/serene) theme by isunjn as
 **Customization Files**:
 - `templates/_custom_css.html` - Gruvbox color variables and CSS overrides
 - `templates/_head_extend.html` - SEO and Open Graph meta tags
-- `templates/home.html`, `templates/post.html`, `templates/prose.html` - Template overrides for Zola 0.22+ syntax highlighting
+- `templates/post.html` - Post template override with subtitle support
 - `themes/custom/gruvbox-light.json` - Gruvbox Light syntax highlighting theme
 - `themes/custom/gruvbox-dark.json` - Gruvbox Dark syntax highlighting theme
 
 ### Syntax Highlighting
 
-Using Zola 0.22+ with the Giallo highlighter and custom Gruvbox themes:
+Using Zola 0.23+ with the Giallo highlighter and custom Gruvbox themes:
 - Light theme uses Gruvbox Light colors for code blocks
 - Dark theme uses Gruvbox Dark Hard colors for code blocks
 - Automatic theme switching based on system preferences or manual toggle
@@ -80,4 +80,4 @@ The custom Gruvbox syntax themes are stored in `themes/custom/` (tracked by this
 
 This site is deployed to GitHub Pages. Push to `main` branch to trigger deployment via GitHub Actions.
 
-The workflow uses Zola 0.22.0 to build the site and deploy to GitHub Pages.
+The workflow installs Zola from Snap to build the site and deploy to GitHub Pages.

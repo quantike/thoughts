@@ -6,7 +6,7 @@ date = '2025-03-10T01:36:47-05:00'
 
 [extra]
 subtitle = 'Zig on roadbumps'
-outdate_alert = true
+outdated_alert = true
 +++
 
 With the release of a [new version of Zig](https://ziglang.org/download/0.14.0/release-notes.html), I was interested to try some of the new features. As a MacOS user for my primary development (sorry Linux folks), this meant the usual steps.

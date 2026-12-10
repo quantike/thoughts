@@ -15,4 +15,4 @@ Collection of projects I am working on in varying stages of completeness.
 
 ## Projects
 
-{{ collection(file="projects.toml") }}
+{{ <collection file="projects.toml" section /> }}

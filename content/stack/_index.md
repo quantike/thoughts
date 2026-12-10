@@ -13,7 +13,7 @@ subtitle = "What I use to get work done"
 
 ## Terminal
 
-{{ collection(file="terminal.toml") }}
+{{ <collection file="terminal.toml" section /> }}
 
 ## Editor
 
@@ -27,4 +27,4 @@ I am wading into AI-assisted coding. I have been using [opencode](http://opencod
 
 ## CLI Tools
 
-{{ collection(file="cli.toml") }}
+{{ <collection file="cli.toml" section /> }}
