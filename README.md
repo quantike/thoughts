@@ -80,4 +80,4 @@ The custom Gruvbox syntax themes are stored in `themes/custom/` (tracked by this
 
 This site is deployed to GitHub Pages. Push to `main` branch to trigger deployment via GitHub Actions.
 
-The workflow installs Zola from Snap to build the site and deploy to GitHub Pages.
+The workflow uses Zola 0.23.6 to build the site and deploy to GitHub Pages.

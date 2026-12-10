@@ -2,7 +2,7 @@
 title = "How to f!;& up your .env file"
 description = "Using format-on-save in neovim broke me"
 date = 2026-12-10
-draft = true
+draft = false
 
 [taxonomies]
 tags = ["vim"]
